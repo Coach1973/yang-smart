@@ -1,0 +1,62 @@
+{
+  "total": 6,
+  "page": "楊健一｜數位轉型顧問・智慧選務系統",
+  "nature": "這一頁的性質：替一位從撥接時代走到 AI 的數位轉型顧問，讓協會理事長和企業主相信「麻煩的選務與資訊大小事，交給他就會變簡單」。",
+  "style": "所以畫風選：日式漫畫網點＋乾淨賽璐璐上色的插畫，因為他的選務簡報本身就是這種漫畫風，整頁的新圖要像出自同一本漫畫；主色深林綠 #193d33、暖陽橘 #f29f05、紙白 #f7f5ed，點綴陶土紅 #ad492b。人像（IMG-001）是真實照片修飾，維持寫實攝影。",
+  "items": [
+    {
+      "id": "IMG-001",
+      "section": "關於健一｜人像主照",
+      "type": "實景修飾",
+      "ratio": "4:5",
+      "ref": "1794440291445.webp",
+      "prompt": "Using the reference photo, keep the man's exact face, glasses, hairstyle and identity unchanged, and turn it into a clean professional half-body portrait photograph: he faces the camera with a calm, trustworthy slight smile, wearing a dark green-brown tweed blazer over a light beige shirt, plain warm cream studio background with soft window light from the left, the whole head and the top of his hair fully inside the frame with generous space above, sharp focus, natural skin tone, realistic photography, no text, no logos, no watermark.",
+      "zh": "把現有視訊截圖修成正式半身照，臉與髮型不變、頭頂完整入框，暖米色背景。"
+    },
+    {
+      "id": "IMG-002",
+      "section": "關於健一｜時間軸 1992",
+      "type": "概念",
+      "ratio": "4:3",
+      "ref": "無",
+      "prompt": "A Taiwanese teenage boy in an early-1990s bedroom at night, leaning toward a glowing beige CRT computer whose screen shows a green text-mode bulletin board layout drawn as abstract blocks, an external dial-up modem with blinking amber lights beside a coiled telephone cable, notebooks with hand-drawn network diagrams scattered on the desk, his face lit with excitement and curiosity, cozy cluttered room, Japanese manga-style illustration with screentone halftone shading and clean cel coloring, confident ink outlines, warm hopeful morning light, color palette of deep forest green #193d33, sunny amber orange #f29f05 and warm paper cream #f7f5ed with small terracotta red #ad492b accents, no text, no letters, no numbers, no logos, no watermark.",
+      "zh": "1992 撥接與 BBS 時代：少年在夜裡守著數據機和綠字螢幕，愛上網路。"
+    },
+    {
+      "id": "IMG-003",
+      "section": "關於健一｜時間軸 1994",
+      "type": "概念",
+      "ratio": "4:3",
+      "ref": "無",
+      "prompt": "A young Taiwanese man in his twenties running his very first small computer workshop in the mid-1990s, assembling a beige desktop PC on a wooden workbench, shelves of hardware boxes and coiled network cables behind him, a soldering iron and screwdrivers neatly laid out, a rolled-up metal shutter door opening onto a sunny street with a parked scooter, determined and proud expression, Japanese manga-style illustration with screentone halftone shading and clean cel coloring, confident ink outlines, warm hopeful morning light, color palette of deep forest green #193d33, sunny amber orange #f29f05 and warm paper cream #f7f5ed with small terracotta red #ad492b accents, no text, no letters, no numbers, no logos, no watermark.",
+      "zh": "1994 第一間工作室：鐵捲門小店面、組裝電腦，從無到有。"
+    },
+    {
+      "id": "IMG-004",
+      "section": "關於健一｜時間軸 2001",
+      "type": "概念",
+      "ratio": "4:3",
+      "ref": "無",
+      "prompt": "A focused Taiwanese IT engineer standing on a ladder pulling bundles of color-coded network cables through an open office ceiling, below him an open server rack with a tidy patch panel and blinking status lights, a tool belt at his waist and a roll of cable on the floor, cross-section view showing the cables running from the ceiling into the rack, sense of craftsmanship and order, Japanese manga-style illustration with screentone halftone shading and clean cel coloring, confident ink outlines, warm hopeful morning light, color palette of deep forest green #193d33, sunny amber orange #f29f05 and warm paper cream #f7f5ed with small terracotta red #ad492b accents, no text, no letters, no numbers, no logos, no watermark.",
+      "zh": "2001 正式立案：親自拉弱電線、整理機房，前線落地師的功夫。"
+    },
+    {
+      "id": "IMG-005",
+      "section": "四大系統｜03 智慧分區廣播",
+      "type": "概念",
+      "ratio": "4:3",
+      "ref": "無",
+      "prompt": "Interior of a bright Taiwanese hypermarket seen from a high angle, the store divided into zones such as fresh produce, a food court and home appliances, ceiling speakers in each zone emitting stylized amber sound-wave rings that stay inside their own zone, a smiling store staff member in a green apron holding a smartphone to trigger an announcement, cheerful shoppers with carts, clean and orderly atmosphere, Japanese manga-style illustration with screentone halftone shading and clean cel coloring, confident ink outlines, warm hopeful morning light, color palette of deep forest green #193d33, sunny amber orange #f29f05 and warm paper cream #f7f5ed with small terracotta red #ad492b accents, no text, no letters, no numbers, no logos, no watermark.",
+      "zh": "大賣場分區廣播：各區喇叭各播各的，店員用手機一鍵插播。"
+    },
+    {
+      "id": "IMG-006",
+      "section": "四大系統｜04 客製化系統落地",
+      "type": "概念",
+      "ratio": "4:3",
+      "ref": "無",
+      "prompt": "A left-to-right journey connected by one glowing amber line: first a middle-aged consultant with glasses listening to a small business owner at a wooden table with sticky-note process sketches, then a neatly wired network cabinet, then a laptop showing an abstract dashboard of bars and blocks, and finally a counter with a QR-code payment stand and a happy customer paying with a phone, a single continuous storyboard-like composition, Japanese manga-style illustration with screentone halftone shading and clean cel coloring, confident ink outlines, warm hopeful morning light, color palette of deep forest green #193d33, sunny amber orange #f29f05 and warm paper cream #f7f5ed with small terracotta red #ad492b accents, no text, no letters, no numbers, no logos, no watermark.",
+      "zh": "一條龍落地：從聽需求、拉網路、做系統到收款，一條線串到底。"
+    }
+  ]
+}
